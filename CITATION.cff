@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: collaborative-filtering-recommender
+message: "Production-grade ALS + Funk-SVD recommender benchmarked on 1.2M user-item interactions."
+authors: [{family-names: "Rangineni", given-names: "Vineetha"}]
+date-released: "2025-03-04"
+version: "0.5.0"
+license: "MIT"
+url: "https://github.com/Vineetha16062001/collaborative-filtering-recommender"
